@@ -1,0 +1,372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #172033;
+}
+
+/* 
+   COURSES SECTION
+======================================== */
+
+.courses-section {
+  width: 100%;
+  padding: 30px 20px 60px;
+}
+
+/* 
+   CONTAINER
+======================================== */
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ======
+   SECTION HEADER
+======================================== */
+
+.section-header {
+  margin-bottom: 68px;
+}
+
+.section-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  color: #172033;
+}
+
+.section-header h1 a {
+  color: #6956e8;
+  text-decoration: underline red;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.section-header p {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #526071;
+}
+
+/* ===
+   COURSES GRID
+======================================== */
+
+.courses-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 28px 26px;
+}
+
+/* ========================================
+   COURSE CARD
+======================================== */
+
+.course-card {
+  width: 100%;
+  background: #ffffff;
+
+  border: 1px solid #e0e3e8;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ========================================
+   COURSE IMAGE
+======================================== */
+
+.course-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.course-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-image img {
+  transform: scale(1.04);
+}
+
+/* ========================================
+   COURSE CONTENT
+======================================== */
+
+.course-content {
+  padding: 28px 28px 30px;
+
+  min-height: 175px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
+   COURSE TITLE
+======================================== */
+
+.course-content h2 {
+  font-size: 19px;
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  color: #172033;
+
+  margin-bottom: 18px;
+}
+
+/* ========================================
+   COURSE INFO
+======================================== */
+
+.course-info {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  font-size: 16px;
+
+  color: #526071;
+}
+
+.rating {
+  color: #172033;
+}
+
+.star {
+  color: #35a76b;
+  font-size: 17px;
+}
+
+.reviews {
+  color: #526071;
+}
+
+.dot {
+  color: #526071;
+}
+
+/* ========================================
+   ENROLL BUTTON
+======================================== */
+
+.enroll {
+  margin-top: auto;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  width: fit-content;
+
+  color: #7357e8;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  transition:
+    color 0.2s ease,
+    gap 0.2s ease;
+}
+
+.enroll span {
+  font-size: 20px;
+
+  line-height: 1;
+
+  transition: transform 0.2s ease;
+}
+
+.enroll:hover {
+  color: #4f36c9;
+
+  gap: 14px;
+}
+
+.enroll:hover span {
+  transform: translateX(3px);
+}
+
+/* ========================================
+   LARGE TABLET
+======================================== */
+
+@media (max-width: 1200px) {
+  .courses-section {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .courses-grid {
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+  }
+
+  .course-image {
+    height: 190px;
+  }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .section-header {
+    margin-bottom: 45px;
+  }
+
+  .section-header h1 {
+    font-size: 30px;
+  }
+
+  .section-header p {
+    font-size: 18px;
+  }
+
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 24px;
+  }
+
+  .course-image {
+    height: 210px;
+  }
+
+  .course-content {
+    padding: 24px;
+
+    min-height: 170px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .courses-section {
+    padding: 25px 16px 50px;
+  }
+
+  .section-header {
+    margin-bottom: 35px;
+  }
+
+  .section-header h1 {
+    font-size: 26px;
+
+    line-height: 1.3;
+  }
+
+  .section-header p {
+    font-size: 16px;
+
+    line-height: 1.5;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+  }
+
+  .course-image {
+    height: 220px;
+  }
+
+  .course-content {
+    padding: 24px;
+
+    min-height: 170px;
+  }
+
+  .course-content h2 {
+    font-size: 18px;
+  }
+
+  .course-info {
+    font-size: 15px;
+  }
+
+  .enroll {
+    font-size: 15px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+  .courses-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .section-header h1 {
+    font-size: 23px;
+  }
+
+  .section-header p {
+    font-size: 15px;
+  }
+
+  .course-image {
+    height: 190px;
+  }
+
+  .course-content {
+    padding: 20px;
+  }
+
+  .course-content h2 {
+    font-size: 17px;
+  }
+}
